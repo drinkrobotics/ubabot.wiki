@@ -18,7 +18,7 @@ The amount of different drinks strongly depends on the number of ingrediences th
 
 ### Cooling
 
-Especially in beginner projects cooling is often missed out. If you are running on single day operations this usually is not a problem and can bes olved either by dry / wet flow coolers and / or ice cube machines. If you are looking at a longer period operation (e.g on a festival) we strongly recommend to include a cooling concept. DIY can be any old fridge, if you go bigger a cooling trailer is the best choice. 
+Especially in beginner projects cooling is often missed out. If you are running on single day operations this usually is not a problem and can be solved either by dry / wet flow coolers and / or ice cube machines. If you are looking at a longer period operation (e.g on a festival) we strongly recommend to include a cooling concept. DIY can be any old fridge, if you go bigger a cooling trailer is the best choice. 
 
 ### CO2 based beverages
 
