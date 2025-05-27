@@ -15,3 +15,7 @@ Regardless if you want to build a machine for fun or for a festival / bar. The a
 The amount of different drinks strongly depends on the number of ingrediences that you have available. Most cocktails share a lot of base ingediences but add some special detail flavor to make the taste unique. There are good recepie databases available to check which kind of cocktails can be made with which set of ingrediences. Another option is to define you own set of preferred drinks and derive the ingrediences from this. 
 
 **Every ingredient will require a seperate pump!**
+
+### Cooling
+
+Especially in beginner projects cooling is often missed out. 
